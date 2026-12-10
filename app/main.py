@@ -17,3 +17,14 @@ def root():
 def health():
     return {"ok": True}
 # Test du déclenchement du workflow GitHub Actions
+
+
+@app.get("/medicine")
+def medicine():
+    return {
+        "medicines": [
+            {"id": 1, "name": "Paracetamol"},
+            {"id": 2, "name": "Ibuprofen"},
+            {"id": 3, "name": "Amoxicillin"},
+        ]
+    }
