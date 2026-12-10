@@ -11,7 +11,7 @@ terraform {
 
 provider "kubernetes" {
   config_path    = "~/.kube/config"
-  config_context = "sha256~rAUjSqrWPnflxqAhnnE27e2lIW8yelXL3ODF_POXwlk"
+  config_context = "echalh-mnl-dev/api-rm2-thpm-p1-openshiftapps-com:6443/echalh-mnl"
   insecure       = true
 }
 
